@@ -1,6 +1,6 @@
 # 看片、返修与留档
 
-只检查要用的区间和接点。对照参考时选相同的动作节点。零散静帧容易漏掉缓慢转向，必要时[查看连续帧](https://github.com/chipfighter/video-skills/blob/main/skills/video-reference-breakdown/references/shot-breakdown.md)。区分实际偏差和原因推测。
+只检查要用的区间和接点。对照参考时选相同的动作节点。零散静帧容易漏掉缓慢转向，必要时[查看连续帧](../../video-reference-breakdown/references/shot-breakdown.md)。区分实际偏差和原因推测。
 
 能用剪辑、调色或补声解决的部分可直接后期处理。反复出现同一问题时，先核对参考素材、构图和生成模式，避免原样重试。局部重拍按当前工具能力选范围，核对两端的动作、持物、光线和声音，保留原件。
 
